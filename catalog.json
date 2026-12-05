@@ -3,7 +3,7 @@
   "ref": "devel",
   "ref_type": "branch",
   "commit": "cf3b92e5fedd26b9dba90a752785b80868126224",
-  "generated_at": "2026-12-04T22:04:57Z",
+  "generated_at": "2026-12-05T21:37:41Z",
   "thresholds": {
     "platinum": 95.0,
     "gold": 90.0,
