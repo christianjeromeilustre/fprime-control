@@ -1,17 +1,23 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:24:14Z",
+  "generated_at": "2026-12-17T01:40:22Z",
   "ref": "devel",
   "commit": "cf3b92e5fedd26b9dba90a752785b80868126224",
-  "tier": "bronze",
+  "tier": "gold",
   "has_sdd": true,
   "sections": 16,
-  "filled_sections": 11,
-  "prose_words": 930,
+  "filled_sections": 16,
   "placeholder_hits": 0,
   "table_kinds": [],
   "declared_kinds": [],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "idiosyncrasies table"
+  ],
   "rendered_url": "https://fprime.jpl.nasa.gov/devel/Svc/Subtopologies/FileHandlingCfdp/docs/sdd/",
   "doxygen": []
 }

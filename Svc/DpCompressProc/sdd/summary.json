@@ -1,21 +1,33 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:24:14Z",
+  "generated_at": "2026-12-17T01:40:22Z",
   "ref": "devel",
   "commit": "cf3b92e5fedd26b9dba90a752785b80868126224",
-  "tier": "bronze",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 15,
-  "filled_sections": 5,
-  "prose_words": 884,
+  "filled_sections": 15,
   "placeholder_hits": 0,
-  "table_kinds": [],
+  "table_kinds": [
+    "events",
+    "parameters",
+    "ports"
+  ],
   "declared_kinds": [
     "data_products",
     "events",
     "parameters",
     "ports"
+  ],
+  "missing": [
+    "design section",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "data products table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/devel/Svc/DpCompressProc/docs/sdd/",
   "doxygen": [
